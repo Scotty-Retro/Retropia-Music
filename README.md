@@ -1,11 +1,26 @@
 # Retropia-Music
 Retropia official music downloads
 
-In Retropia 3.5, open **Settings → Music Hub → Online catalogue → Refresh catalogue**. Return to **Online catalogue** and choose **Download all missing tracks** or browse **Music packs** to pick individual tracks.
+In Retropia 3.5 or later, open **Settings → Music Hub → Online catalogue → Refresh catalogue**. Return to **Online catalogue** and choose **Download all missing tracks** or browse **Music packs** to pick individual tracks.
 
 If you changed the source, set **Change GitHub repository** to `Scotty-Retro/Retropia-Music`.
 
 [Browse themes](https://github.com/Scotty-Retro/Retropia-Themes)
+
+## Volume 2
+
+Eight new instrumentals bring the catalogue to 16 tracks. Each music pack now has two tracks. Refresh the catalogue to add the new titles to your choices. These pieces were generated with OpenAI Sound for Retropia, levelled and encoded in Ogg Vorbis.
+
+| Pack | Track | Mood |
+| --- | --- | --- |
+| Neon Nights | [Glass Boulevard](tracks/glass_boulevard.ogg) | Synthwave |
+| Insert Coin | [Cabinet Fever](tracks/cabinet_fever.ogg) | Arcade rock |
+| Pixel Power | [Pocket Parade](tracks/pocket_parade.ogg) | Chiptune |
+| Dragon’s Realm | [Ember Crown](tracks/ember_crown.ogg) | Cinematic fantasy |
+| Midnight Run | [Apex Lights](tracks/apex_lights.ogg) | Outrun |
+| Orbital Zero | [Deep Relay](tracks/deep_relay.ogg) | Ambient electronica |
+| Trigger Happy | [Quarantine](tracks/quarantine.ogg) | Atmospheric horror |
+| Retro Chill | [Sunday Pixels](tracks/sunday_pixels.ogg) | Jazz hop |
 
 ## Volume 1
 

@@ -72,6 +72,78 @@
       "pack": "chill",
       "bytes": 569040,
       "sha256": "ba7996a7bfb6a4a15975d46a735c33c1f8ea19d5caeced2814ec3d0c49c232e0"
+    },
+    {
+      "id": "glass_boulevard",
+      "artist": "Retropia Originals",
+      "title": "Glass Boulevard",
+      "credit": "Original · OpenAI Sound",
+      "pack": "neon",
+      "bytes": 678570,
+      "sha256": "f0e9365a072c23a5176df8381c035f4f1f35786345dd68e380acb9403ec6c198"
+    },
+    {
+      "id": "cabinet_fever",
+      "artist": "Retropia Originals",
+      "title": "Cabinet Fever",
+      "credit": "Original · OpenAI Sound",
+      "pack": "arcade",
+      "bytes": 755967,
+      "sha256": "46395f45f6ca49ee9b1bfc6f726bd0e33a2ad3cc7f802f7f5f99201fa98ceb10"
+    },
+    {
+      "id": "pocket_parade",
+      "artist": "Retropia Originals",
+      "title": "Pocket Parade",
+      "credit": "Original · OpenAI Sound",
+      "pack": "pixel",
+      "bytes": 677341,
+      "sha256": "f2ffcd672bd609027aee619547c2db5e94e5acaa2932aede02c16c06a5933193"
+    },
+    {
+      "id": "ember_crown",
+      "artist": "Retropia Originals",
+      "title": "Ember Crown",
+      "credit": "Original · OpenAI Sound",
+      "pack": "dragon",
+      "bytes": 745678,
+      "sha256": "83a62a0221205b1bcc864404bb811ad939503e7f672b55b433dd7c05b0ee18c3"
+    },
+    {
+      "id": "apex_lights",
+      "artist": "Retropia Originals",
+      "title": "Apex Lights",
+      "credit": "Original · OpenAI Sound",
+      "pack": "drive",
+      "bytes": 651475,
+      "sha256": "c0dee311888603bff81825e399d6d18cd5730449de4d808189f68db0d8b78cb5"
+    },
+    {
+      "id": "deep_relay",
+      "artist": "Retropia Originals",
+      "title": "Deep Relay",
+      "credit": "Original · OpenAI Sound",
+      "pack": "space",
+      "bytes": 822206,
+      "sha256": "b7835430d3046cf29834a120689cb914f4befa8e1ed6ec67c0e688ad729db019"
+    },
+    {
+      "id": "quarantine",
+      "artist": "Retropia Originals",
+      "title": "Quarantine",
+      "credit": "Original · OpenAI Sound",
+      "pack": "action",
+      "bytes": 620698,
+      "sha256": "99552a3185b45c46bfd688fd5a10ef9e7233fd86a182c9b7db2e33b90e20e9e1"
+    },
+    {
+      "id": "sunday_pixels",
+      "artist": "Retropia Originals",
+      "title": "Sunday Pixels",
+      "credit": "Original · OpenAI Sound",
+      "pack": "chill",
+      "bytes": 689930,
+      "sha256": "f6da0b5a6836c28c129ae061ee2a7d857c5234ecdd42e68b7bcb35a8a085133e"
     }
   ]
 }
