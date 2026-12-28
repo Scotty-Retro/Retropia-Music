@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "tracks": [
+    {
+      "id": "night_signal",
+      "artist": "Retropia Originals",
+      "title": "Night Signal",
+      "credit": "Original · OpenAI Sound",
+      "pack": "neon",
+      "bytes": 685808,
+      "sha256": "3e4b2a11577074b1c4da711853525b14a3ec5099ec38bc175c2ae04069ae7bd5"
+    },
+    {
+      "id": "token_rush",
+      "artist": "Retropia Originals",
+      "title": "Token Rush",
+      "credit": "Original · OpenAI Sound",
+      "pack": "arcade",
+      "bytes": 720364,
+      "sha256": "06fc9a86855a2e5440dc9f110dee55561e97679f9e2144790728a3f564fd78af"
+    },
+    {
+      "id": "bit_garden",
+      "artist": "Retropia Originals",
+      "title": "Bit Garden",
+      "credit": "Original · OpenAI Sound",
+      "pack": "pixel",
+      "bytes": 664371,
+      "sha256": "271ebf2068b7d4b2f2e38be116aa9a3edf53dfa7ff7b06237d15a643cdc6a6dc"
+    },
+    {
+      "id": "moon_gate",
+      "artist": "Retropia Originals",
+      "title": "Moon Gate",
+      "credit": "Original · OpenAI Sound",
+      "pack": "dragon",
+      "bytes": 744853,
+      "sha256": "d0a82bb53ef20dc8585e875f83801389c38ec8e59b799fccca3b8a3866e5a8b7"
+    },
+    {
+      "id": "afterburn",
+      "artist": "Retropia Originals",
+      "title": "Afterburn",
+      "credit": "Original · OpenAI Sound",
+      "pack": "drive",
+      "bytes": 685782,
+      "sha256": "1e82a8c76045880e96bfd6ee58f707acb808873005c29fd38cf0ce5188f0acad"
+    },
+    {
+      "id": "star_relay",
+      "artist": "Retropia Originals",
+      "title": "Star Relay",
+      "credit": "Original · OpenAI Sound",
+      "pack": "space",
+      "bytes": 654331,
+      "sha256": "ec8738544add321e507c764628ed9581f8dd11d0bfb4fdf007635ebae08f0a88"
+    },
+    {
+      "id": "lock_on",
+      "artist": "Retropia Originals",
+      "title": "Lock On",
+      "credit": "Original · OpenAI Sound",
+      "pack": "action",
+      "bytes": 681312,
+      "sha256": "874c0f00ada6d15742d80fa5967b4b5bfde0f8caf471a4a19849b675fbe2f58a"
+    },
+    {
+      "id": "save_point",
+      "artist": "Retropia Originals",
+      "title": "Save Point",
+      "credit": "Original · OpenAI Sound",
+      "pack": "chill",
+      "bytes": 569040,
+      "sha256": "ba7996a7bfb6a4a15975d46a735c33c1f8ea19d5caeced2814ec3d0c49c232e0"
+    }
+  ]
+}
