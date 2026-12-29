@@ -144,6 +144,78 @@
       "pack": "chill",
       "bytes": 689930,
       "sha256": "f6da0b5a6836c28c129ae061ee2a7d857c5234ecdd42e68b7bcb35a8a085133e"
+    },
+    {
+      "id": "neon_ferry",
+      "artist": "Retropia Originals",
+      "title": "Neon Ferry",
+      "credit": "Original · OpenAI Sound",
+      "pack": "neon",
+      "bytes": 905746,
+      "sha256": "ecb9a3339529b18d7fcd6bfaefefdae854e09ee8e7929688993835dcc274329e"
+    },
+    {
+      "id": "brass_tokens",
+      "artist": "Retropia Originals",
+      "title": "Brass Tokens",
+      "credit": "Original · OpenAI Sound",
+      "pack": "arcade",
+      "bytes": 961859,
+      "sha256": "5bf5aa2937cdb63b0035f2b18f5ad4ab65e28e94ea145f5bdda57a65ebea1a84"
+    },
+    {
+      "id": "cloud_cartridge",
+      "artist": "Retropia Originals",
+      "title": "Cloud Cartridge",
+      "credit": "Original · OpenAI Sound",
+      "pack": "pixel",
+      "bytes": 828787,
+      "sha256": "f821b3482819eeb8db38570afb31cc34a0c180f3bb31e7e15598885ca99321bf"
+    },
+    {
+      "id": "lantern_oath",
+      "artist": "Retropia Originals",
+      "title": "Lantern Oath",
+      "credit": "Original · OpenAI Sound",
+      "pack": "dragon",
+      "bytes": 941386,
+      "sha256": "ede16af388971d9e2a8a1f9a05691b06889b243131b688ca57adf02f93404d04"
+    },
+    {
+      "id": "carbon_skyline",
+      "artist": "Retropia Originals",
+      "title": "Carbon Skyline",
+      "credit": "Original · OpenAI Sound",
+      "pack": "drive",
+      "bytes": 1093238,
+      "sha256": "0089c9a919db363aa2027c3a3e1e87344e269bea73ed22e42c269d04185cfda7"
+    },
+    {
+      "id": "tidal_orbit",
+      "artist": "Retropia Originals",
+      "title": "Tidal Orbit",
+      "credit": "Original · OpenAI Sound",
+      "pack": "space",
+      "bytes": 1070170,
+      "sha256": "d06e0b80763e934d55a91f684ecc061070ba31b6de6329174adbde47cfd5503d"
+    },
+    {
+      "id": "laser_district",
+      "artist": "Retropia Originals",
+      "title": "Laser District",
+      "credit": "Original · OpenAI Sound",
+      "pack": "action",
+      "bytes": 1009920,
+      "sha256": "37d6699a3421473fa300275472d941ded67f3f6cf6104057d67a87f306410888"
+    },
+    {
+      "id": "rain_on_the_glass",
+      "artist": "Retropia Originals",
+      "title": "Rain on the Glass",
+      "credit": "Original · OpenAI Sound",
+      "pack": "chill",
+      "bytes": 837273,
+      "sha256": "92700f95aac596d0f94383fce3fe1107eede3b7cb464ed329449d69adcc9dfe7"
     }
   ]
 }

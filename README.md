@@ -7,9 +7,26 @@ If you changed the source, set **Change GitHub repository** to `Scotty-Retro/Ret
 
 [Browse themes](https://github.com/Scotty-Retro/Retropia-Themes)
 
+## Volume 3
+
+Eight instrumentals add 9 minutes 36 seconds to the library. Each track runs for 72 seconds. Try the artwork pairings in [Retropia Assets](https://github.com/Scotty-Retro/Retropia-Assets). Match theme selects the category. To hear a particular track, pick it from Music packs.
+
+| Pack | Track | Artwork pairing |
+| --- | --- | --- |
+| Neon Nights | [Neon Ferry](tracks/neon_ferry.ogg) | Electric Harbour |
+| Insert Coin | [Brass Tokens](tracks/brass_tokens.ogg) | Pinball Palace |
+| Pixel Power | [Cloud Cartridge](tracks/cloud_cartridge.ogg) | Cloudport 16 |
+| Dragon’s Realm | [Lantern Oath](tracks/lantern_oath.ogg) | Cinder Dynasty |
+| Midnight Run | [Carbon Skyline](tracks/carbon_skyline.ogg) | Apex Thunder |
+| Orbital Zero | [Tidal Orbit](tracks/tidal_orbit.ogg) | Perihelion |
+| Trigger Happy | [Laser District](tracks/laser_district.ogg) | Laser Sentinel |
+| Retro Chill | [Rain on the Glass](tracks/rain_on_the_glass.ogg) | Sunday Replay |
+
+Original pieces generated with OpenAI Sound for Retropia, levelled and encoded as stereo Ogg Vorbis.
+
 ## Volume 2
 
-Eight new instrumentals bring the catalogue to 16 tracks. Each music pack now has two tracks. Refresh the catalogue to add the new titles to your choices. These pieces were generated with OpenAI Sound for Retropia, levelled and encoded in Ogg Vorbis.
+Volume 2 added a second track to every music pack. Refresh the catalogue to add the new titles to your choices. These pieces were generated with OpenAI Sound for Retropia, levelled and encoded in Ogg Vorbis.
 
 | Pack | Track | Mood |
 | --- | --- | --- |
@@ -46,3 +63,4 @@ Save the supplied pack ZIP on your device. In Retropia open **Settings → Music
 The launcher reads `catalogue.json` and `tracks/<id>.ogg` on the main branch of the configured public GitHub repository. Keep both at the repository root. In a music ZIP, put the same files at the root without a parent folder. GitHub's automatic source archive puts everything inside a folder, so use the supplied pack ZIP for offline import.
 
 Keep IDs stable. Each entry gives the byte count and SHA-256 digest of the exact audio. New audio needs a fresh ID. Publish new tracks before changing the catalogue. Keep existing tracks available for users with older catalogues. The Android Studio project includes a pack builder in tools/music_catalogue.py.
+
