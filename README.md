@@ -7,6 +7,16 @@ If you changed the source, set **Change GitHub repository** to `Scotty-Retro/Ret
 
 [Browse themes](https://github.com/Scotty-Retro/Retropia-Themes)
 
+## Volume 4 · Three new instrumentals
+
+Choose a track under Music packs. Match theme selects the pack. These three original instrumentals were made with OpenAI Sound for Retropia.
+
+| Track | Time | Music pack | Matching theme |
+| --- | --- | --- | --- |
+| [Lotus Current](tracks/lotus_current.ogg) | 1:20 | Retro Chill | Moonpool |
+| [Summit Stage](tracks/summit_stage.ogg) | 1:20 | Midnight Run | Snowline Rally |
+| [Satellite Strut](tracks/satellite_strut.ogg) | 1:00 | Insert Coin | Starshift Disco |
+
 ## Volume 3
 
 Eight instrumentals add 9 minutes 36 seconds to the library. Each track runs for 72 seconds. Try the artwork pairings in [Retropia Assets](https://github.com/Scotty-Retro/Retropia-Assets). Match theme selects the category. To hear a particular track, pick it from Music packs.
@@ -63,4 +73,3 @@ Save the supplied pack ZIP on your device. In Retropia open **Settings → Music
 The launcher reads `catalogue.json` and `tracks/<id>.ogg` on the main branch of the configured public GitHub repository. Keep both at the repository root. In a music ZIP, put the same files at the root without a parent folder. GitHub's automatic source archive puts everything inside a folder, so use the supplied pack ZIP for offline import.
 
 Keep IDs stable. Each entry gives the byte count and SHA-256 digest of the exact audio. New audio needs a fresh ID. Publish new tracks before changing the catalogue. Keep existing tracks available for users with older catalogues. The Android Studio project includes a pack builder in tools/music_catalogue.py.
-

@@ -216,6 +216,33 @@
       "pack": "chill",
       "bytes": 837273,
       "sha256": "92700f95aac596d0f94383fce3fe1107eede3b7cb464ed329449d69adcc9dfe7"
+    },
+    {
+      "id": "lotus_current",
+      "title": "Lotus Current",
+      "artist": "Retropia Originals",
+      "credit": "Original · OpenAI Sound",
+      "pack": "chill",
+      "bytes": 1183960,
+      "sha256": "7a3f1b632568b8d54b68c3aed3c34316b8d3c3c281d8e3c08b6578d9736a8493"
+    },
+    {
+      "id": "summit_stage",
+      "title": "Summit Stage",
+      "artist": "Retropia Originals",
+      "credit": "Original · OpenAI Sound",
+      "pack": "drive",
+      "bytes": 1418677,
+      "sha256": "93f360b44def20fdfa12db2e31f33a6a268c6af8a9f42c70dbe90f715a9d41e9"
+    },
+    {
+      "id": "satellite_strut",
+      "title": "Satellite Strut",
+      "artist": "Retropia Originals",
+      "credit": "Original · OpenAI Sound",
+      "pack": "arcade",
+      "bytes": 856191,
+      "sha256": "d61c9cfd61bd41e1bfc8690d82dc5bdc5e0a592587f87cd9533eee1bef9980f5"
     }
   ]
 }
