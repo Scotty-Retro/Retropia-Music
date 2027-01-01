@@ -7,6 +7,16 @@ If you changed the source, set **Change GitHub repository** to `Scotty-Retro/Ret
 
 [Browse themes](https://github.com/Scotty-Retro/Retropia-Themes)
 
+## Volume 5 · Neon Glass
+
+Three new instrumentals made with OpenAI Sound for Retropia. Each runs for 1 minute 4 seconds. Choose a track in Music Hub to hear it on its own. Match theme selects the music pack.
+
+| Track | Music pack | Theme |
+| --- | --- | --- |
+| [Silk After Dark](tracks/silk_after_dark.ogg) | Neon Nights | Kitsune Bloom |
+| [Tilt the Clock](tracks/tilt_the_clock.ogg) | Insert Coin | Clockwork Tilt |
+| [Heliopause](tracks/heliopause.ogg) | Orbital Zero | Solar Pursuit |
+
 ## Volume 4 · Three new instrumentals
 
 Choose a track under Music packs. Match theme selects the pack. These three original instrumentals were made with OpenAI Sound for Retropia.

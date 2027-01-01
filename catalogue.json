@@ -243,6 +243,33 @@
       "pack": "arcade",
       "bytes": 856191,
       "sha256": "d61c9cfd61bd41e1bfc8690d82dc5bdc5e0a592587f87cd9533eee1bef9980f5"
+    },
+    {
+      "id": "silk_after_dark",
+      "title": "Silk After Dark",
+      "artist": "Retropia Originals",
+      "credit": "Original · OpenAI Sound",
+      "pack": "neon",
+      "bytes": 1027089,
+      "sha256": "b3327010e1837f5cfce787a9d358873a360740b53f2af9c35b27d62eb3f00d9e"
+    },
+    {
+      "id": "tilt_the_clock",
+      "title": "Tilt the Clock",
+      "artist": "Retropia Originals",
+      "credit": "Original · OpenAI Sound",
+      "pack": "arcade",
+      "bytes": 958760,
+      "sha256": "6de8d7eb8606df47259b0d9e7900812c2a473f0723462099881f95eae89e12e4"
+    },
+    {
+      "id": "heliopause",
+      "title": "Heliopause",
+      "artist": "Retropia Originals",
+      "credit": "Original · OpenAI Sound",
+      "pack": "space",
+      "bytes": 996393,
+      "sha256": "8bca19b4305468f3d2194d3d40da913a32aa323d98b9c1bce13b618ee912a440"
     }
   ]
 }
