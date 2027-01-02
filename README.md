@@ -7,6 +7,17 @@ If you changed the source, set **Change GitHub repository** to `Scotty-Retro/Ret
 
 [Browse themes](https://github.com/Scotty-Retro/Retropia-Themes)
 
+## Volume 7 · Live Wire and the shooting galleries
+
+Each original instrumental runs for 64 seconds. Choose the track in **Music packs** to hear the full version of its startup music. Created with OpenAI Sound for Retropia.
+
+| Track | Music pack | Matching startup video |
+| --- | --- | --- |
+| [Voltage Parade](tracks/voltage_parade.ogg) | Neon Nights | [Live Wire](https://github.com/Scotty-Retro/Retropia-Startup-Videos/blob/main/videos/Retropia-Live-Wire.mp4) |
+| [Boardwalk Bounce](tracks/boardwalk_bounce.ogg) | Insert Coin | [Ricochet Pier](https://github.com/Scotty-Retro/Retropia-Startup-Videos/blob/main/videos/Retropia-Ricochet-Pier.mp4) |
+| [Sector Lockdown](tracks/sector_lockdown.ogg) | Trigger Happy | [Containment Shift](https://github.com/Scotty-Retro/Retropia-Startup-Videos/blob/main/videos/Retropia-Containment-Shift.mp4) |
+| [Brass and Dust](tracks/brass_and_dust.ogg) | Midnight Run | [High Noon Circuit](https://github.com/Scotty-Retro/Retropia-Startup-Videos/blob/main/videos/Retropia-High-Noon-Circuit.mp4) |
+
 ## Volume 5 · Neon Glass
 
 Three new instrumentals made with OpenAI Sound for Retropia. Each runs for 1 minute 4 seconds. Choose a track in Music Hub to hear it on its own. Match theme selects the music pack.

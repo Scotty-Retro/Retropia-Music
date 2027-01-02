@@ -270,6 +270,42 @@
       "pack": "space",
       "bytes": 996393,
       "sha256": "8bca19b4305468f3d2194d3d40da913a32aa323d98b9c1bce13b618ee912a440"
+    },
+    {
+      "id": "voltage_parade",
+      "artist": "Retropia Originals",
+      "title": "Voltage Parade",
+      "credit": "Original · OpenAI Sound",
+      "pack": "neon",
+      "bytes": 1290258,
+      "sha256": "c6291136562121eea2e9fae6a9711f6e57672d3d1a8cab02b8086734ea013459"
+    },
+    {
+      "id": "boardwalk_bounce",
+      "artist": "Retropia Originals",
+      "title": "Boardwalk Bounce",
+      "credit": "Original · OpenAI Sound",
+      "pack": "arcade",
+      "bytes": 1152645,
+      "sha256": "c6c507f9455cd3cb2850a362d09c1a3260b12a52004d6b9059508440af3f877b"
+    },
+    {
+      "id": "sector_lockdown",
+      "artist": "Retropia Originals",
+      "title": "Sector Lockdown",
+      "credit": "Original · OpenAI Sound",
+      "pack": "action",
+      "bytes": 1293256,
+      "sha256": "f64217274c540f635d30815349a43e27cf3c2c16a2cc7b99f5dba07c9469a446"
+    },
+    {
+      "id": "brass_and_dust",
+      "artist": "Retropia Originals",
+      "title": "Brass and Dust",
+      "credit": "Original · OpenAI Sound",
+      "pack": "drive",
+      "bytes": 1231612,
+      "sha256": "4e87cbb2c1e3807d90f689fecb3492eb948d6159f19b7450fb764bf4752ed8b3"
     }
   ]
 }
